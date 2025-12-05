@@ -16,7 +16,7 @@ export default function RealTimeTranslate() {
 
   // Translation provider: 'google' or 'libre'
   const [translationProvider, setTranslationProvider] = useState('google');
-  const [translationApiKey, setTranslationApiKey] = useState('AIzaSyBrFJOyH714ZEN1s2cZBM5cxvpJcLc-xYI');
+  const [translationApiKey, setTranslationApiKey] = useState('');
   const [libreEndpoint, setLibreEndpoint] = useState('https://libretranslate.de/translate');
 
   const recognitionRef = useRef(null);
